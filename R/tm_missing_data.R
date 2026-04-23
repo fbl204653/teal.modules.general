@@ -369,7 +369,7 @@ encoding_missing_data <- function(id, summary_per_patient = FALSE, ggtheme, data
       bslib::input_switch(
         id = ns("any_na"),
         label = tags$div(
-          HTML("Add <b>anyna</b> variable"),
+          HTML("Add <b>Any NA</b> variable"),
           bslib::tooltip(
             icon("circle-info"),
             tags$span(
